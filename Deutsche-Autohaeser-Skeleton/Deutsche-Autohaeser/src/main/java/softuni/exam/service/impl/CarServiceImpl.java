@@ -17,6 +17,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.List;
+import java.util.Optional;
 
 @Service
 public class CarServiceImpl implements CarService {
@@ -104,5 +105,9 @@ public class CarServiceImpl implements CarService {
         } catch (Exception e) {
             return null;
         }
+    }
+
+    public Optional<Car> findCarById(Long offeringCar) {
+        return carRepository.findById(offeringCar);
     }
 }

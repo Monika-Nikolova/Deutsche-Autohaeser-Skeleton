@@ -14,7 +14,7 @@ public class DealersImportDto {
     @XmlElement(name = "dealer")
     private List<DealerInputDto> dealers;
 
-    public List<DealerInputDto> getDealers() {
+    public List<DealerInputDto> getDealerDtos() {
         return dealers;
     }
 
